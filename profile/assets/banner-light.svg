@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Team JHF Korean Patch Organization Banner (Light)</title>
+  <desc id="desc">Team JHF — Unofficial Korean Patches, Classic PC Game Launchers, Localization and QA Skills</desc>
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F8FAFE" />
+      <stop offset="100%" stop-color="#F4F6FB" />
+    </linearGradient>
+    <radialGradient id="glow-indigo-l" cx="18%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#5B5BD6" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#5B5BD6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-blue-l" cx="88%" cy="30%" r="40%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dot-grid-l" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748B" fill-opacity="0.14" />
+    </pattern>
+    <linearGradient id="accent-bar-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5B5BD6" />
+      <stop offset="50%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="1" y="1" width="1198" height="258" rx="16" fill="url(#bg-light)" stroke="#D8DEE9" stroke-width="1.5" />
+  <rect x="1" y="1" width="1198" height="258" rx="16" fill="url(#dot-grid-l)" />
+  <rect x="1" y="1" width="1198" height="258" rx="16" fill="url(#glow-indigo-l)" />
+  <rect x="1" y="1" width="1198" height="258" rx="16" fill="url(#glow-blue-l)" />
+
+  <!-- Top accent stripe -->
+  <rect x="48" y="0.5" width="240" height="3" rx="1.5" fill="url(#accent-bar-l)" />
+
+  <!-- Left emblem (minimal cat silhouette honoring org avatar) -->
+  <g transform="translate(48, 65)">
+    <rect x="0" y="0" width="130" height="130" rx="32" fill="#0F172A" stroke="#CBD5E1" stroke-width="1.5" />
+    <circle cx="65" cy="65" r="49" fill="#F1F5F9" />
+    <!-- Cat ears -->
+    <path d="M36 58 L39 30 L56 46 Z" fill="#1E293B" />
+    <path d="M94 58 L91 30 L74 46 Z" fill="#1E293B" />
+    <!-- Inner ears -->
+    <path d="M41 53 L42.5 39 L52 48 Z" fill="#475569" />
+    <path d="M89 53 L87.5 39 L78 48 Z" fill="#475569" />
+    <!-- Cat head -->
+    <ellipse cx="65" cy="68" rx="32" ry="27" fill="#1E293B" />
+    <!-- Eyes -->
+    <circle cx="53" cy="65" r="3.4" fill="#FFFFFF" />
+    <circle cx="77" cy="65" r="3.4" fill="#FFFFFF" />
+    <!-- Subtle eye highlights -->
+    <circle cx="54.2" cy="63.8" r="1.1" fill="#5B5BD6" />
+    <circle cx="78.2" cy="63.8" r="1.1" fill="#5B5BD6" />
+    <!-- Nose & :3 mouth -->
+    <path d="M62.5 71 L67.5 71 L65 73.8 Z" fill="#FFFFFF" />
+    <path d="M59.5 76 Q62.2 79.2 65 75.2 Q67.8 79.2 70.5 76" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Whiskers -->
+    <line x1="29" y1="67" x2="42" y2="69" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="28" y1="74" x2="42" y2="73" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="101" y1="67" x2="88" y2="69" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round" />
+    <line x1="102" y1="74" x2="88" y2="73" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round" />
+  </g>
+
+  <!-- Micro label pill -->
+  <rect x="216" y="48" width="148" height="24" rx="12" fill="#EEF2FF" stroke="#5B5BD6" stroke-opacity="0.45" stroke-width="1" />
+  <circle cx="231" cy="60" r="3" fill="#5B5BD6" />
+  <text x="296" y="64" text-anchor="middle" fill="#4338CA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.1">TEAM-JHF-PATCH</text>
+
+  <!-- Main title & inline tag -->
+  <text x="216" y="126" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.8">Team JHF</text>
+  <rect x="456" y="94" width="102" height="30" rx="15" fill="#5B5BD6" />
+  <text x="507" y="113" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1">KR PATCH</text>
+
+  <!-- Subtitle -->
+  <text x="216" y="164" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="0.15">Unofficial Korean Patches · Classic PC Game Launchers · Localization &amp; QA Skills</text>
+
+  <!-- Category chips -->
+  <rect x="216" y="188" width="146" height="28" rx="6" fill="#FFFFFF" stroke="#D8DEE9" stroke-width="1" />
+  <rect x="216" y="188" width="3" height="28" rx="1.5" fill="#5B5BD6" />
+  <text x="290" y="206" text-anchor="middle" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.7">KOREAN PATCHES</text>
+
+  <rect x="374" y="188" width="170" height="28" rx="6" fill="#FFFFFF" stroke="#D8DEE9" stroke-width="1" />
+  <rect x="374" y="188" width="3" height="28" rx="1.5" fill="#2563EB" />
+  <text x="460" y="206" text-anchor="middle" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.7">WINDOWS LAUNCHERS</text>
+
+  <rect x="556" y="188" width="166" height="28" rx="6" fill="#FFFFFF" stroke="#D8DEE9" stroke-width="1" />
+  <rect x="556" y="188" width="3" height="28" rx="1.5" fill="#0F766E" />
+  <text x="640" y="206" text-anchor="middle" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.7">AGENT SKILLS &amp; QA</text>
+
+  <!-- Right SRPG tilemap / bitmap glyph mosaic accent -->
+  <g transform="translate(960, 48)">
+    <!-- Row 0 -->
+    <rect x="48" y="0" width="20" height="20" rx="4" fill="#5B5BD6" fill-opacity="0.14" />
+    <rect x="96" y="0" width="20" height="20" rx="4" fill="#2563EB" fill-opacity="0.20" />
+    <rect x="120" y="0" width="20" height="20" rx="4" fill="#CBD5E1" fill-opacity="0.55" />
+    <rect x="168" y="0" width="20" height="20" rx="4" fill="#5B5BD6" fill-opacity="0.26" />
+    <!-- Row 1 -->
+    <rect x="24" y="24" width="20" height="20" rx="4" fill="#CBD5E1" fill-opacity="0.45" />
+    <rect x="72" y="24" width="20" height="20" rx="4" fill="#5B5BD6" fill-opacity="0.38" />
+    <rect x="96" y="24" width="20" height="20" rx="4" fill="#5B5BD6" fill-opacity="0.18" />
+    <rect x="144" y="24" width="20" height="20" rx="4" fill="#0F766E" fill-opacity="0.26" />
+    <rect x="168" y="24" width="20" height="20" rx="4" fill="#2563EB" fill-opacity="0.16" />
+    <!-- Row 2 -->
+    <rect x="0" y="48" width="20" height="20" rx="4" fill="#CBD5E1" fill-opacity="0.35" />
+    <rect x="48" y="48" width="20" height="20" rx="4" fill="#2563EB" fill-opacity="0.32" />
+    <rect x="72" y="48" width="20" height="20" rx="4" fill="#5B5BD6" fill-opacity="0.58" />
+    <rect x="120" y="48" width="20" height="20" rx="4" fill="#2563EB" fill-opacity="0.38" />
+    <rect x="144" y="48" width="20" height="20" rx="4" fill="#0F766E" fill-opacity="0.44" />
+    <!-- Row 3 -->
+    <rect x="24" y="72" width="20" height="20" rx="4" fill="#5B5BD6" fill-opacity="0.22" />
+    <rect x="72" y="72" width="20" height="20" rx="4" fill="#2563EB" fill-opacity="0.24" />
+    <rect x="96" y="72" width="20" height="20" rx="4" fill="#5B5BD6" fill-opacity="0.68" />
+    <rect x="120" y="72" width="20" height="20" rx="4" fill="#0F766E" fill-opacity="0.30" />
+    <rect x="168" y="72" width="20" height="20" rx="4" fill="#CBD5E1" fill-opacity="0.65" />
+    <!-- Row 4 -->
+    <rect x="48" y="96" width="20" height="20" rx="4" fill="#0F766E" fill-opacity="0.22" />
+    <rect x="96" y="96" width="20" height="20" rx="4" fill="#2563EB" fill-opacity="0.42" />
+    <rect x="144" y="96" width="20" height="20" rx="4" fill="#5B5BD6" fill-opacity="0.34" />
+    <rect x="168" y="96" width="20" height="20" rx="4" fill="#0F766E" fill-opacity="0.52" />
+    <!-- Row 5 -->
+    <rect x="24" y="120" width="20" height="20" rx="4" fill="#CBD5E1" fill-opacity="0.40" />
+    <rect x="72" y="120" width="20" height="20" rx="4" fill="#5B5BD6" fill-opacity="0.20" />
+    <rect x="120" y="120" width="20" height="20" rx="4" fill="#2563EB" fill-opacity="0.22" />
+    <rect x="144" y="120" width="20" height="20" rx="4" fill="#CBD5E1" fill-opacity="0.50" />
+    <!-- Row 6 -->
+    <rect x="96" y="144" width="20" height="20" rx="4" fill="#0F766E" fill-opacity="0.20" />
+    <rect x="120" y="144" width="20" height="20" rx="4" fill="#5B5BD6" fill-opacity="0.16" />
+    <rect x="168" y="144" width="20" height="20" rx="4" fill="#2563EB" fill-opacity="0.26" />
+  </g>
+</svg>
