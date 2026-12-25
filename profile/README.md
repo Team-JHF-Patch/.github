@@ -4,7 +4,7 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Team-JHF-Patch/.github/main/profile/assets/banner-light.png" />
     <img alt="Team JHF Korean Patch Organization Banner" src="https://raw.githubusercontent.com/Team-JHF-Patch/.github/main/profile/assets/banner-light.png" width="100%" />
   </picture>
-  <p>고전 PC 게임의 비공식 한국어 패치, 현대 Windows 호환성 런처, 현지화 및 QA 오픈소스 도구를 개발하고 배포하는 Team JHF의 한글화 조직입니다.</p>
+  <p>고전 PC 게임의 비공식 한국어 패치 및 현지화 도구를 개발하고 배포하는 Team JHF의 한글화 배포용 조직입니다.</p>
 </div>
 
 <div align="center">
