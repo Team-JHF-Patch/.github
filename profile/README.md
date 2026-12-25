@@ -9,17 +9,14 @@
 
 <div align="center">
 
-[![Team JHF · Korean Patch][org-shield]][org-url]
-[![Platform · Windows / Steam][platform-shield]][repos-url]
-[![Open-Source Tools · MIT][oss-shield]][oss-anchor]
-[![Contact · contact@earlydreamer.dev][contact-shield]][contact-url]
+[![Team JHF · KR Patch][org-shield]][org-url] [![Windows · Steam][platform-shield]][repos-url] [![Tools · MIT][oss-shield]][oss-anchor] [![Contact · contact@earlydreamer.dev][contact-shield]][contact-url]
 
 </div>
 
 <div align="center">
   <a href="#한국어-패치">한국어 패치</a> &middot;
   <a href="#호환성-런처">호환성 런처</a> &middot;
-  <a href="#현지화-및-qa-도구">현지화·QA 도구</a> &middot;
+  <a href="#현지화-및-qa-도구">현지화 및 QA 도구</a> &middot;
   <a href="#배포-원칙과-권리-고지">배포 원칙과 권리 고지</a> &middot;
   <a href="#문의">문의</a>
 </div>
@@ -28,25 +25,31 @@
 
 ## 한국어 패치
 
-| 프로젝트 | 대상 | 최신 릴리스 | 주요 내용 |
-| --- | --- | --- | --- |
-| Wind Fantasy 3 ([`wf3-kr-release`](https://github.com/Team-JHF-Patch/wf3-kr-release)) | Windows · Steam | [![wf3-release][wf3-shield]][wf3-release-url] | 본편과 외전 텍스트 번역, 스킬트리 및 메뉴 그래픽 한글화, 18px 전용 한글 폰트, 고DPI·창모드 보정 및 설정 런처 |
-| Wind Fantasy 4 ([`wf4-kr-release`](https://github.com/Team-JHF-Patch/wf4-kr-release)) | Windows · Steam | [![wf4-release][wf4-shield]][wf4-release-url] | 비공식 한국어 패치 공개 베타, 전용 패치 런처, 원본 복원·세이브 복구 및 오류 보고 패키지 생성 지원 |
+Steam Windows 버전에 적용하는 비공식 한국어 패치입니다.
+
+| 프로젝트 | 내용 | 릴리스 |
+| :--- | :--- | ---: |
+| [**Wind&nbsp;Fantasy&nbsp;3**](https://github.com/Team-JHF-Patch/wf3-kr-release) | 본편·외전 번역, 스킬트리·메뉴 그래픽 한글화, 18px 전용 폰트, 창모드·고DPI 보정 | [![wf3-release][wf3-shield]][wf3-release-url] |
+| [**Wind&nbsp;Fantasy&nbsp;4**](https://github.com/Team-JHF-Patch/wf4-kr-release) | 공개 베타 패치, 전용 런처, 원본 복원·세이브 복구, 오류 보고 패키지 지원 | [![wf4-release][wf4-shield]][wf4-release-url] |
 
 ## 호환성 런처
 
-| 프로젝트 | 필요 환경 | 최신 릴리스 | 주요 내용 |
-| --- | --- | --- | --- |
-| Wind Fantasy 1 ([`wf-1-kr-launcher`](https://github.com/Team-JHF-Patch/wf-1-kr-launcher)) | 한국어판 + Steam 대만판 | [![wf1-release][wf1-shield]][wf1-release-url] | 한국어판 데이터를 Steam Win10 클라이언트에 적용, CP949 텍스트 보정, DirectDraw 화면 설정 및 원본 복구 |
-| Wind Fantasy SP ([`wf-sp-kr-launcher`](https://github.com/Team-JHF-Patch/wf-sp-kr-launcher)) | 한국어판 + Steam 대만판 | [![wfsp-release][wfsp-shield]][wfsp-release-url] | 한국어판 데이터 적용, 후반부 `stage`·FY성 `man` 버그 보정, CP949·`TextOutA` 보정, 런처 자동 업데이트 |
-| 파이널 택틱스 ([`finaltactics-startup-patch`](https://github.com/Team-JHF-Patch/finaltactics-startup-patch)) | 한국어 Windows판 보유자 | [![ft-release][ft-shield]][ft-release-url] | 초반 이벤트 멈춤·클릭 선입력·Indeo/AVI 초기화 문제 보정, DirectDraw 호환 래퍼·해상도·FPS 설정 및 원본 복구 |
+보유 중인 정식 발매본을 최신 Windows·Steam 환경에서 실행하도록 보정하는 런처입니다.
+
+| 프로젝트 | 내용 | 릴리스 |
+| :--- | :--- | ---: |
+| [**Wind&nbsp;Fantasy&nbsp;1**](https://github.com/Team-JHF-Patch/wf-1-kr-launcher) | 한국어판 데이터 Steam 대만판 Win10 적용, CP949·화면 설정 및 원본 복구 | [![wf1-release][wf1-shield]][wf1-release-url] |
+| [**Wind&nbsp;Fantasy&nbsp;SP**](https://github.com/Team-JHF-Patch/wf-sp-kr-launcher) | 한국어판 데이터 Steam 대만판 적용, `stage`·`man`·CP949·`TextOutA` 보정, 자동 업데이트 | [![wfsp-release][wfsp-shield]][wfsp-release-url] |
+| [**파이널&nbsp;택틱스**](https://github.com/Team-JHF-Patch/finaltactics-startup-patch) | 한국어판 초반 멈춤·클릭 선입력·Indeo/AVI 우회, DirectDraw 래퍼, 해상도·FPS 설정, 원본 복구 | [![ft-release][ft-shield]][ft-release-url] |
 
 ## 현지화 및 QA 도구
 
-| 저장소 | 호환 환경 | 버전 · 라이선스 | 주요 내용 |
-| --- | --- | --- | --- |
-| JHF KR Patch Skill ([`jhf-kr-patch-skill`](https://github.com/Team-JHF-Patch/jhf-kr-patch-skill)) | Claude Code · Codex · `.agents/skills/` | [![skill-release][skill-shield]][skill-release-url] [![MIT][mit-shield]][skill-license-url] | PC·레거시 게임 한국어 패치 스캐폴딩 절차, 읽기 전용 구조 스캐너, 단계별 상태 점검기 |
-| Freefall QA ([`freefall-qa`](https://github.com/Team-JHF-Patch/freefall-qa)) | Claude Code · Codex · Windows | [![ffqa-version][ffqa-shield]][ffqa-url] [![MIT][mit-shield]][ffqa-license-url] | Windows 게임·GUI 앱 백그라운드 캡처와 조작, 범용 D3D9 백버퍼 자동 캡처, Frida 어댑터 및 VLM 현지화 QA 파이프라인 |
+Claude Code, Codex 등 에이전트 하네스에서 사용하는 MIT 라이선스 오픈소스 도구입니다.
+
+| 도구 | 내용 | 버전 |
+| :--- | :--- | ---: |
+| [**JHF&nbsp;KR&nbsp;Patch&nbsp;Skill**](https://github.com/Team-JHF-Patch/jhf-kr-patch-skill) | PC·레거시 게임 한국어 패치 스캐폴딩, 읽기 전용 구조 스캐너, 단계별 점검기 | [![skill-release][skill-shield]][skill-release-url] |
+| [**Freefall&nbsp;QA**](https://github.com/Team-JHF-Patch/freefall-qa) | Windows 게임·GUI 백그라운드 캡처·조작, 범용 D3D9 백버퍼 캡처 및 VLM 현지화 QA | [![ffqa-version][ffqa-shield]][ffqa-url] |
 
 ## 배포 원칙과 권리 고지
 
@@ -63,29 +66,26 @@
 - 개별 패치, 런처, 도구의 버그 제보와 개선 의견은 해당 저장소의 GitHub Issues로 받습니다.
 - 저작권 관련 문의와 조직 전반 연락은 [`contact@earlydreamer.dev`](mailto:contact@earlydreamer.dev)로 보내 주세요.
 
-[org-shield]: https://img.shields.io/badge/Team_JHF-Korean_Patch-5B5BD6?style=flat-square
+[org-shield]: https://img.shields.io/badge/Team_JHF-KR_Patch-5B5BD6?style=flat-square
 [org-url]: https://github.com/Team-JHF-Patch
-[platform-shield]: https://img.shields.io/badge/Platform-Windows_%2F_Steam-1F2937?style=flat-square
+[platform-shield]: https://img.shields.io/badge/Windows-Steam-1F2937?style=flat-square
 [repos-url]: https://github.com/orgs/Team-JHF-Patch/repositories
-[oss-shield]: https://img.shields.io/badge/Open--Source_Tools-MIT-2563EB?style=flat-square
+[oss-shield]: https://img.shields.io/badge/Tools-MIT-2563EB?style=flat-square
 [oss-anchor]: #현지화-및-qa-도구
 [contact-shield]: https://img.shields.io/badge/Contact-contact%40earlydreamer.dev-0F766E?style=flat-square
 [contact-url]: mailto:contact@earlydreamer.dev
 
-[wf3-shield]: https://img.shields.io/github/v/release/Team-JHF-Patch/wf3-kr-release?include_prereleases&style=flat-square&label=release&color=5B5BD6
+[wf3-shield]: https://img.shields.io/github/v/release/Team-JHF-Patch/wf3-kr-release?include_prereleases&style=flat-square&label=&color=5B5BD6
 [wf3-release-url]: https://github.com/Team-JHF-Patch/wf3-kr-release/releases/latest
-[wf4-shield]: https://img.shields.io/github/v/release/Team-JHF-Patch/wf4-kr-release?include_prereleases&style=flat-square&label=beta&color=2563EB
+[wf4-shield]: https://img.shields.io/github/v/release/Team-JHF-Patch/wf4-kr-release?include_prereleases&style=flat-square&label=&color=2563EB
 [wf4-release-url]: https://github.com/Team-JHF-Patch/wf4-kr-release/releases/latest
-[wf1-shield]: https://img.shields.io/github/v/release/Team-JHF-Patch/wf-1-kr-launcher?include_prereleases&style=flat-square&label=beta&color=2563EB
+[wf1-shield]: https://img.shields.io/github/v/release/Team-JHF-Patch/wf-1-kr-launcher?include_prereleases&style=flat-square&label=&color=2563EB
 [wf1-release-url]: https://github.com/Team-JHF-Patch/wf-1-kr-launcher/releases/latest
-[wfsp-shield]: https://img.shields.io/github/v/release/Team-JHF-Patch/wf-sp-kr-launcher?include_prereleases&style=flat-square&label=beta&color=2563EB
+[wfsp-shield]: https://img.shields.io/github/v/release/Team-JHF-Patch/wf-sp-kr-launcher?include_prereleases&style=flat-square&label=&color=2563EB
 [wfsp-release-url]: https://github.com/Team-JHF-Patch/wf-sp-kr-launcher/releases/latest
-[ft-shield]: https://img.shields.io/github/v/release/Team-JHF-Patch/finaltactics-startup-patch?include_prereleases&style=flat-square&label=release&color=5B5BD6
+[ft-shield]: https://img.shields.io/github/v/release/Team-JHF-Patch/finaltactics-startup-patch?include_prereleases&style=flat-square&label=&color=5B5BD6
 [ft-release-url]: https://github.com/Team-JHF-Patch/finaltactics-startup-patch/releases/latest
-[skill-shield]: https://img.shields.io/github/v/release/Team-JHF-Patch/jhf-kr-patch-skill?include_prereleases&style=flat-square&label=release&color=5B5BD6
+[skill-shield]: https://img.shields.io/github/v/release/Team-JHF-Patch/jhf-kr-patch-skill?include_prereleases&style=flat-square&label=&color=5B5BD6
 [skill-release-url]: https://github.com/Team-JHF-Patch/jhf-kr-patch-skill/releases/latest
-[mit-shield]: https://img.shields.io/badge/license-MIT-2563EB?style=flat-square
-[skill-license-url]: https://github.com/Team-JHF-Patch/jhf-kr-patch-skill/blob/main/LICENSE
-[ffqa-shield]: https://img.shields.io/badge/version-0.1.0-5B5BD6?style=flat-square
+[ffqa-shield]: https://img.shields.io/badge/-v0.1.0-5B5BD6?style=flat-square
 [ffqa-url]: https://github.com/Team-JHF-Patch/freefall-qa
-[ffqa-license-url]: https://github.com/Team-JHF-Patch/freefall-qa/blob/main/LICENSE
